@@ -1,3 +1,4 @@
+```bash
 kubectl apply -f - <<EOF
 apiVersion: cert-manager.io/v1alpha2
 kind: ClusterIssuer
@@ -62,4 +63,4 @@ spec:
     - http01:
         ingress:
           class: nginx
-EOF
+EOF```
